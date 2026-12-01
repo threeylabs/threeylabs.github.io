@@ -1,2 +1,3 @@
 # threeylabs.github.io
-Official website of 3Y Labs – Game Development Studio
+Official website of ThreeY Labs – Game Development Studio
+

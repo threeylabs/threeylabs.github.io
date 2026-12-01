@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="3Y Labs - Independent mobile game development studio.">
+<meta name="description" content="ThreeY Labs - Independent mobile game development studio.">
 <meta name="theme-color" content="#090b12">
-<title>3Y Labs | Game Development Studio</title>
+<title>ThreeY Labs | Game Development Studio</title>
 
 <style>
 :root {
@@ -309,6 +309,8 @@ footer a:hover {
         padding: 25px;
     }
 }
+/* Updates preserve the original studio layout. */
+body{font-size:16px}.eyebrow,.tag{font-size:14px}.game-info p{font-size:16px}.nav-links{font-size:16px}.game-cover{display:block;width:100%;height:230px;object-fit:cover}a:focus-visible{outline:3px solid var(--blue);outline-offset:5px}.text-link{color:var(--blue);text-decoration:underline;text-underline-offset:4px}.game-info .text-link{display:block;margin-top:16px}.feature-layout{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}.feature-layout h3{font-size:26px}.feature-layout p{color:var(--muted);margin:16px 0}.feature-layout img,.gameplay-shot img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:12px}figcaption{font-size:14px;color:var(--muted);margin-top:12px}.gameplay-shot{max-width:900px;margin:36px auto 0}.legal-links{display:flex;flex-wrap:wrap;align-items:center;gap:18px}.legal-owner{color:var(--muted);margin-top:24px}.nav-links a{min-height:44px;display:inline-flex;align-items:center}footer{font-size:14px}@media(max-width:850px){.feature-layout{grid-template-columns:1fr}.logo{font-size:25px;letter-spacing:0}section{scroll-margin-top:160px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 
@@ -317,7 +319,7 @@ footer a:hover {
 <header>
     <nav class="container">
         <a href="#" class="logo">
-            <span>3Y</span> LABS
+            <span>ThreeY</span> Labs
         </a>
 
         <div class="nav-links">
@@ -370,17 +372,16 @@ footer a:hover {
         <div class="games-grid">
 
             <article class="game-card">
-                <div class="game-art zombie">
-                    ZOMBIE<br>SURVIVAL
-                </div>
+                <a href="#ghoulvane" aria-label="Explore Ghoulvane: Zombie Shooter"><img class="game-cover" src="assets/ghoulvane-armory.png" alt="Ghoulvane armory showing weapons and upgrades" width="1920" height="1080" loading="lazy"></a>
 
                 <div class="game-info">
                     <span class="tag">COMING SOON</span>
-                    <h3>Zombie Survival FPS</h3>
+                    <h3>Ghoulvane: Zombie Shooter</h3>
                     <p>
                         Survive the apocalypse, explore
                         abandoned cities and fight
                         relentless waves of the undead.
+                        <a class="text-link" href="#ghoulvane">Explore Ghoulvane</a>
                     </p>
                 </div>
             </article>
@@ -395,7 +396,7 @@ footer a:hover {
                     <h3>Core Diver</h3>
                     <p>
                         Discover a new adventure
-                        from 3Y Labs.
+                        from ThreeY Labs.
                     </p>
                 </div>
             </article>
@@ -420,14 +421,27 @@ footer a:hover {
     </div>
 </section>
 
+<section id="ghoulvane" aria-labelledby="ghoulvane-title">
+    <div class="container">
+        <div class="eyebrow">Featured game · Android · In development</div>
+        <h2 class="section-title" id="ghoulvane-title">Ghoulvane: Zombie Shooter</h2>
+        <p class="section-description">Hold your ground. Complete objectives. Survive the undead.</p>
+        <div class="feature-layout">
+            <figure><a href="assets/ghoulvane-armory.png"><img src="assets/ghoulvane-armory.png" alt="Ghoulvane weapon selection and upgrade screen" width="1920" height="1080" loading="lazy"></a><figcaption>Build your loadout in the armory.</figcaption></figure>
+            <div><h3>Survival, on your terms.</h3><p>Fight zombie waves, work through missions and unlock weapons in a first-person survival experience built for Android.</p><p>Ghoulvane is in development. Screenshots show a development build; visuals and features may change before release.</p><p>Intended audience: 16+. The official content rating is pending; PEGI 16 has not been awarded.</p><div class="legal-links"><a class="button" href="privacy/ghoulvane.html">Privacy Policy · EN / TR</a><a class="text-link" href="terms.html">Terms of Service · EN / TR</a></div></div>
+        </div>
+        <figure class="gameplay-shot"><a href="assets/ghoulvane-perks.png"><img src="assets/ghoulvane-perks.png" alt="Ghoulvane development build showing a choice of combat perks" width="1920" height="1080" loading="lazy"></a><figcaption>Choose a perk for the next challenge. Development screenshot.</figcaption></figure>
+    </div>
+</section>
+
 <section class="about" id="about">
     <div class="container about-content">
 
         <div class="eyebrow">Who We Are</div>
-        <h2 class="section-title">About 3Y Labs</h2>
+        <h2 class="section-title">About ThreeY Labs</h2>
 
         <p>
-            3Y Labs is an independent game development
+            ThreeY Labs is an independent game development
             studio focused on creating engaging mobile
             games across multiple genres.
         </p>
@@ -472,15 +486,10 @@ footer a:hover {
         <h2 class="section-title">Privacy Policies</h2>
 
         <p class="section-description">
-            Individual privacy policies will be published
-            for each game before its release.
-            For privacy-related questions, please contact
-            our support email.
+            Read the Ghoulvane privacy policy in English or Turkish. It explains local saves, advertising, purchases and your privacy choices.
         </p>
 
-        <a href="mailto:threeylabs@gmail.com">
-            Privacy Contact
-        </a>
+        <div class="legal-links"><a class="button" href="privacy/ghoulvane.html">Ghoulvane Privacy Policy</a><a class="text-link" href="terms.html">Terms of Service</a><a class="text-link" href="mailto:threeylabs@gmail.com">Privacy Contact</a></div><p class="legal-owner">Operated by Oğuz Albayrak under the ThreeY Labs brand · Türkiye.</p>
 
     </div>
 </section>
@@ -490,13 +499,13 @@ footer a:hover {
 <footer>
     <div class="container footer-content">
         <span>
-            &copy; 2026 3Y Labs. All rights reserved.
+            &copy; 2026 ThreeY Labs. All rights reserved.
         </span>
 
         <div>
             <a href="#privacy">Privacy</a>
             &nbsp; | &nbsp;
-            <a href="#support">Support</a>
+            <a href="#support">Support</a> &nbsp; | &nbsp; <a href="terms.html">Terms</a>
         </div>
     </div>
 </footer>
